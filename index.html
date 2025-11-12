@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Faizan Ansari — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f0b16;
+      --card:#121018;
+      --muted:#9aa0b4;
+      --accent1:#7b3fe4;
+      --accent2:#00d4ff;
+      --glass:rgba(255,255,255,0.04);
+      --radius:14px;
+      --maxw:1100px;
+      --gap:20px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:radial-gradient(1200px 600px at 10% 10%, rgba(123,63,228,0.12), transparent 8%), radial-gradient(1000px 500px at 90% 90%, rgba(0,212,255,0.06), transparent 8%),var(--bg);
+      color:#e8eefc;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+    }
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      display:grid;
+      grid-template-columns:1fr 340px;
+      gap:var(--gap);
+      align-items:start;
+    }
+    header{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{
+      width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#071022;box-shadow:0 8px 30px rgba(123,63,228,0.15);
+    }
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:var(--accent2)}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:22px;backdrop-filter:blur(6px);box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+
+    .hero{display:flex;gap:24px;align-items:center}
+    .intro{flex:1}
+    .intro h1{margin:0;font-size:28px;letter-spacing:-0.3px}
+    .intro p.lead{margin:10px 0 18px;color:var(--muted);font-size:15px}
+    .cta{display:flex;gap:12px}
+    .btn{padding:10px 14px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#071022}
+    .btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .profile-pic{width:132px;height:132px;border-radius:18px;flex-shrink:0;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:26px;color:var(--accent2)}
+
+    .content{display:grid;grid-template-rows:auto auto auto;gap:18px}
+
+    .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .project{padding:14px;border-radius:12px;background:var(--card);transition:transform .18s ease, box-shadow .18s ease}
+    .project:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(0,0,0,0.6)}
+    .project h3{margin:0 0 8px;font-size:15px}
+    .project p{margin:0;color:var(--muted);font-size:13px}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{background:var(--glass);padding:8px 10px;border-radius:999px;font-weight:600;color:var(--muted);font-size:13px}
+
+    aside .contact{display:flex;flex-direction:column;gap:12px}
+    .meta{display:flex;flex-direction:column;gap:8px}
+    .meta b{font-size:13px}
+    .socials{display:flex;gap:10px}
+    .socials a{padding:8px 10px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.00));text-decoration:none;color:var(--muted);font-weight:700}
+
+    footer{grid-column:1/-1;margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:980px){
+      .container{grid-template-columns:1fr;}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      .hero{flex-direction:column;align-items:flex-start}
+      .projects-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+       <div class="logo">
+  <img src="profile.jpg" alt="Logo" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+</div>
+
+        <div>
+          <div style="font-weight:800">Faizan Ansari</div>
+          <div style="font-size:13px;color:var(--muted)">Frontend • Student • Problem solver</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main style="grid-column:1/2">
+      <section class="card hero">
+        <div class="intro">
+          <h1>Hi, I am Faizan. I build beautiful and usable web experiences.</h1>
+          <p class="lead">I am a Computer Science student at Delhi Technological University (DTU) who loves frontend development, UI design and clean code. I build projects that focus on performance and delightful interactions.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="#contact">Say Hello</a>
+          </div>
+        </div>
+         
+      </section>
+
+      <section id="about" class="card content" style="margin-top:14px">
+        <div>
+          <h2 style="margin:0 0 8px">About me</h2>
+          <p style="margin:0;color:var(--muted)">I'm a student at DTU studying Computer Science and eager to learn new technologies. I enjoy converting ideas into clean, accessible interfaces and improving user experiences with thoughtful design.</p>
+        </div>
+
+        <div id="projects">
+          <h2 style="margin:0 0 10px">Selected projects</h2>
+          <div class="projects-grid">
+            <article class="project">
+              <h3>Portfolio Website</h3>
+              <p>Responsive portfolio built with HTML, CSS and a little JavaScript.</p>
+            </article>
+            <article class="project">
+              <h3>Task Manager App</h3>
+              <p>Small single-page app to manage daily tasks and reminders.</p>
+            </article>
+            <article class="project">
+              <h3>Shop UI Clone</h3>
+              <p>E-commerce UI clone focusing on animations and accessibility.</p>
+            </article>
+            <article class="project">
+              <h3>Algo Visualizer</h3>
+              <p>Interactive visualizations to learn sorting and graph algorithms.</p>
+            </article>
+          </div>
+        </div>
+
+        <div id="skills" style="margin-top:8px">
+          <h2 style="margin:0 0 10px">Skills</h2>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Git</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside style="grid-column:2/3">
+      <section class="card contact">
+        <div class="meta">
+          <div style="font-weight:800">Contact</div>
+          <div style="color:var(--muted);font-size:14px">Email</div>
+          <div style="font-weight:700">faizan137037@gmail.com</div>
+        </div>
+        <div>
+          <div style="color:var(--muted);font-size:14px;margin-bottom:6px">Location</div>
+          <div style="font-weight:700">Delhi, India</div>
+        </div>
+        <div style="margin-top:8px">
+          <div style="color:var(--muted);font-size:14px;margin-bottom:8px">Social</div>
+          <div class="socials">
+            <a href="#">Github</a>
+            <div class="socials">
+                <a href="https://www.instagram.com/mr.faizan_96/" target="_blank">Instagram</a>
+    <a href="https://www.linkedin.com/in/faizan-ansari-662275379/" target="_blank"> LinkedIn</a>
+</div>
+</div>
+</section>
+
+    
+    </aside>
+
+    <footer>
+     Faizan Ansari • Thanks for the visit !
+    </footer>
+  </div>
+</body>
+</html>
